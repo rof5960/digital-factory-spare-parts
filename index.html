@@ -3,13 +3,15 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Digital Factory - Spare Parts</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Industrial Spare Parts</title>
 
     <style>
         body {
             font-family: Arial, sans-serif;
             background: #f4f6f8;
             margin: 0;
+            color: #173047;
         }
         header {
             background: #173047;
@@ -17,13 +19,18 @@
             padding: 30px;
         }
         main {
-            max-width: 900px;
+            max-width: 1000px;
             margin: 30px auto;
             padding: 20px;
         }
+        .catalog {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
         .product {
             background: white;
-            padding: 30px;
+            padding: 25px;
             border-radius: 8px;
             border: 1px solid #ddd;
         }
@@ -34,26 +41,21 @@
         .available {
             color: green;
         }
-    </style>
-
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Product",
-        "name": "6205-2RSH-SKF",
-        "sku": "524",
-        "brand": {
-            "@type": "Brand",
-            "name": "SKF"
-        },
-        "offers": {
-            "@type": "Offer",
-            "price": 6.84,
-            "priceCurrency": "EUR",
-            "availability": "https://schema.org/InStock"
+        .button {
+            display: inline-block;
+            background: #173047;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 5px;
         }
-    }
-    </script>
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
 </head>
 
 <body>
@@ -64,18 +66,45 @@
 </header>
 
 <main>
-    <div class="product">
-        <h2>Deep Groove Ball Bearing</h2>
-        <p>Product Name: 6205-2RSH-SKF</p>
-        <p>Article Number: 524</p>
-        <p>Manufacturer: SKF</p>
-        <p class="price">6.84 EUR</p>
-        <p class="available">In Stock</p>
-        <p>Delivery time: 3 days</p>
-    </div>
+    <h2>Product Catalog</h2>
+    <p>Select a spare part to view product details.</p>
 
-    <p>University project - simulated supplier data.</p>
+    <div class="catalog">
+
+        <div class="product">
+            <h2>SIMATIC Interface Module</h2>
+            <p>Manufacturer: Siemens</p>
+            <p>Article Number: 6ES7155-6AU01-0BN0</p>
+            <p class="price">289.90 EUR</p>
+            <p class="available">In Stock</p>
+            <p>Delivery time: 3 days</p>
+            <a class="button"
+               href="products/6es7155-6au01-0bn0.html">
+               View Product
+            </a>
+        </div>
+
+        <div class="product">
+            <h2>SIMATIC ET 200SP Component</h2>
+            <p>Manufacturer: Siemens</p>
+            <p>Article Number: 6ES7193-6PA00-0AA0</p>
+            <p class="price">49.90 EUR</p>
+            <p class="available">In Stock</p>
+            <p>Delivery time: 5 days</p>
+            <a class="button"
+               href="products/6es7193-6pa00-0aa0.html">
+               View Product
+            </a>
+        </div>
+
+    </div>
 </main>
+
+<footer>
+    University demonstration only.<br>
+    Prices, availability and delivery times are simulated.<br>
+    Not an official Siemens shop.
+</footer>
 
 </body>
 </html>
